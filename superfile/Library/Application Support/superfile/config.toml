@@ -1,0 +1,46 @@
+# Appearance
+
+theme = "catppuchin-mocha"
+nerdfont = true
+transparent_background = false
+
+
+# Behaviour
+
+editor = ""
+dir_editor = "open"
+
+auto_check_update = false
+cd_on_quit = false
+default_directory = "."
+
+default_sort_type = 4
+sort_order_reversed = false
+case_sensitive_sort = false
+
+
+# File Preview
+
+default_open_file_preview = true
+show_image_preview = true
+show_panel_footer_info = true
+
+code_previewer = ""
+file_preview_width = 3
+enable_file_preview_border = true
+
+
+# Layout
+
+sidebar_width = 18
+sidebar_actions = ["home", "pinned", "disks"]
+
+file_panel_extra_columns = 2
+file_panel_name_percent = 65
+
+
+# Plugins
+
+zoxide_support = true
+metadata = false
+enable_md5_checksum = false

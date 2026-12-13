@@ -1,0 +1,30 @@
+# Theme
+theme = Catppuccin Mocha
+
+# Font
+font-family = JetBrains Mono
+font-size = 14
+
+# Window
+window-padding-x = 12
+window-padding-y = 12
+window-padding-balance = true
+window-inherit-working-directory = true
+
+# Appearance
+background-opacity = 1.0
+macos-titlebar-style = hidden
+
+# Cursor
+cursor-style = block
+cursor-style-blink = false
+
+# Mouse
+mouse-hide-while-typing = true
+
+# MacOS
+macos-option-as-alt = true
+
+# Shell
+shell-integration = detect
+command = /bin/zsh -l
