@@ -28,6 +28,10 @@ brew "pnpm"
 
 brew "awscli"
 
+# Fonts
+
+cask "font-jetbrains-mono-nerd-font"
+
 # Apps 
 
 cask "displaylink"

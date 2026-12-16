@@ -26,6 +26,7 @@ PACKAGES=(
     zsh
     starship
     superfile
+    grok-build
 )
 
 echo "===> Checking for dotfile conflicts..."
