@@ -30,7 +30,16 @@ brew "awscli"
 
 # Apps 
 
+cask "displaylink"
 cask "linear"
 cask "zoom"
 cask "slack"
 cask "mongodb-compass"
+cask "windows-app"
+cask "burp-suite"
+cask "docker-desktop"
+
+# Dev
+
+cask "claude-code"
+cask "grok-build-app"
